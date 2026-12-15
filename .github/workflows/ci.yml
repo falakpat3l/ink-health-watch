@@ -2,6 +2,10 @@ name: CI
 on:
   push:
   pull_request:
+# The automatic GitHub token can only read this repo.
+permissions:
+  contents: read
+
 jobs:
   build:
     runs-on: ubuntu-latest
